@@ -2,15 +2,18 @@
 
 ![Quzr Addon Icon](src/main/resources/assets/icons/icon.png)
 <br>
-> Meteor-Client addon, made by Me. Mostly mace pvp stuff plus some handy utilities.
+> Meteor-Client addon, made by Me devloper101 and OfficialSparkMC and Qazar1234. Mostly mace pvp stuff plus some handy utilities.
 
 
 ## Features
 
 **Mace combat**
-- Smasher — teleports above and smashes down with the mace when YOU hit someone, no auto targeting
+- Smasher — teleports above and smashes down with the mace when YOU hit someone, no auto targeting works in cave also now
 - Totem bypass — pops stacked totems in one burst (the whole list lands in one tick; roofs are pierced)
 - Blacklist — `.blacklist add/remove/dis/list` keeps a kill list (saved across restarts); while the module is on, listed players within range (default 60 blocks) get smashed with UltraAura's code
+-Protect command .protect add/remove the protection list for players in team protection hitback hits the players who hit the player in your protection list this is an experimental feature still in devlopment
+-Enderchestmace uses your link with enderchestmace to smash players and entities using the mace in your enderchest works anywhere even if you break the orignal enderchest right-click an enderchest to link it
+-Remoteenderchest links your ender chest from any distance don't disconnect if you don't want to break the link press e to veiw the GUI and put and take out items,Orignal code from trouser-streak Remotenderchest module
 - MaceBreakerPro — axe + mace combo that breaks shields
 - UltraAura — teleports to the player closest to your crosshair, smashes them and teleports back
 - ArrowKiller — teleports bow/trident shots onto the target (enable AntiPop)
@@ -42,22 +45,22 @@
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/turbocorex/Quzr-Addon.git
+git clone https://github.com/devloper101/Quzr-Addon
 cd Quzr-Addon
 ```
 
 ### 2. Install dependencies (*arch-linux* or *arch based linux*)
 
-Install Java 21:
+Install Java 25:
 
 ```bash
-sudo pacman -S jdk21-openjdk
+sudo pacman -S jdk25-openjdk
 ```
 
-Set Java 21 as the active JDK:
+Set Java 25 as the active JDK:
 
 ```bash
-sudo archlinux-java set java-21-openjdk
+sudo archlinux-java set java-25-openjdk
 ```
 
 Verify the Java version:
@@ -71,7 +74,7 @@ java -version
 Run the Gradle build:
 
 ```bash
-./gradlew build
+./gradlew clean build
 ```
 
 ### 4. Build output
